@@ -2,6 +2,8 @@ Welcome to the smartmet-engine-observation wiki!
 
 Here will hopefully some day be included the instructions on how to configure the observation engine.
 
-[Configuring available observation parameters](Configuring-available-observation-parameters)
+Instructions so far are mostly work-in-progress:
 
-[How to add new weather stations](How-to-add-new-weather-stations)
+* [Configuring Observation Engine](Configuring-Observation-Engine)
+* [Configuring Observation Parameters](Configuring-Observation-Parameters)
+* [How To Add Weather Stations](How-To-Add-Weather-Stations)
